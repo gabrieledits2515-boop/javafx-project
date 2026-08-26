@@ -1,0 +1,10 @@
+#arquivo
+ .mvnw
+.pom
+
+
+
+#pastas
+.idea/
+.mvn/
+target/
